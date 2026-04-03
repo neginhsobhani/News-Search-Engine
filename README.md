@@ -17,13 +17,6 @@ It includes:
 
 ---
 
-## 🏗️ System Architecture
-
-<p align="center">
-  <img src="docs/architecture.svg" width="800"/>
-</p>
-
-
 ## ⚙️ Phase 1 – Core Information Retrieval
 
 ### 📄 Document Preprocessing
